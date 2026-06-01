@@ -1,0 +1,6 @@
+{
+  "name": "Gridaan",
+  "description": "Premium school websites and next-generation ERP platforms for educational leaders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
